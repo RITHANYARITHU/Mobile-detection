@@ -1,0 +1,12 @@
+2025-08-07 15-43-24 | Detected: cell phone | Confidence: 0.72
+2025-08-07 15-43-25 | Detected: cell phone | Confidence: 0.60
+2025-08-07 15-43-25 | Detected: cell phone | Confidence: 0.52
+2025-08-07 15-43-26 | Detected: cell phone | Confidence: 0.64
+2025-08-07 15-43-27 | Detected: cell phone | Confidence: 0.60
+2025-08-07 15-43-27 | Detected: cell phone | Confidence: 0.63
+2025-08-07 15-43-28 | Detected: cell phone | Confidence: 0.56
+2025-08-07 15-43-28 | Detected: cell phone | Confidence: 0.70
+2025-08-07 15-43-29 | Detected: cell phone | Confidence: 0.73
+2025-08-07 15-43-29 | Detected: cell phone | Confidence: 0.62
+2025-08-07 15-43-29 | Detected: cell phone | Confidence: 0.81
+2025-08-07 15-43-30 | Detected: cell phone | Confidence: 0.51

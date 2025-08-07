@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 1
+names: ['mobile_phones']
+
+roboflow:
+  workspace: mobile-detection-okliu
+  project: mobile_phone_detection-paez5
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/mobile-detection-okliu/mobile_phone_detection-paez5/dataset/3
